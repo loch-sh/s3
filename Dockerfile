@@ -12,7 +12,7 @@ COPY src/ src/
 RUN cargo build --release --locked
 
 # Stage 2: Runtime
-FROM mirror.gcr.io/library/alpine:3.24.4@sha256:93b41ef40b1677fce8fcc64ff4af09daddfacf5040afde618bc46c1e2d1cc7d4
+FROM mirror.gcr.io/library/alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 # Fixed, unprivileged uid/gid 100:101: the values Alpine assigned to the `s3`
 # system user in images up to 1.2.0, so existing /data volumes stay writable.
 # The server also runs under any other uid
